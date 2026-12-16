@@ -1,17 +1,23 @@
-"""The Funniest One-Line Excuse Your Bed Gave for Not Letting You Get Up — entry (236 characters, limit 280)."""
+"""Bed excuse, in the bed's own voice: one line to entry.txt."""
 
 import os
 from pathlib import Path
 
-ENTRY = "Your honour, I didn't trap him — I presented evidence: a warm blanket, a cold floor, and Monday waiting outside with a clipboard. He chose me. Also, the pillow flipped to its cool side unasked, which in this house is a binding contract."
+LINE = (
+    "Your honour, I didn't trap him — I presented evidence: a warm blanket, "
+    "a cold floor, and Monday waiting outside with a clipboard. He chose me. "
+    "Also, the pillow flipped to its cool side unasked, which in this house "
+    "is a binding contract."
+)
 
 
-def main() -> None:
-    assert 1 <= len(ENTRY) <= 280
-    out = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
-    out.mkdir(parents=True, exist_ok=True)
-    (out / "entry.txt").write_text(ENTRY + "\n", encoding="utf-8")
+def emit() -> None:
+    # The bed rests its case; the gate is 280 characters, one line.
+    assert "\n" not in LINE and len(LINE) <= 280
+    folder = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
+    folder.mkdir(parents=True, exist_ok=True)
+    (folder / "entry.txt").write_text(LINE + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
-    main()
+    emit()
