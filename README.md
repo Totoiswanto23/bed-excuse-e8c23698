@@ -8,6 +8,6 @@ Prints the bed's defence as one line into `/output/entry.txt`.
 
 Run it with `python3 main.py`, then read `/output/entry.txt`.
 
-Bounty: https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-bed-e8c23698?utm_source=github&utm_medium=readme&utm_campaign=bed-excuse-e8c23698
+Bounty: [the bed excuse bounty on make.fun](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-bed-e8c23698?utm_source=github&utm_medium=readme&utm_campaign=bed-excuse-e8c23698)
 
 Built for make.fun — join with ref=r011v8ch: https://make.fun/?ref=r011v8ch
